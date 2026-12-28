@@ -29,13 +29,13 @@ DroidInfo PC — приложение для Windows, которое помог�
 ## Где скачать DroidInfo?
 
 - **Официальный сайт:** https://droidinfo.cc/
-- **Все релизы и файлы:** https://github.com/Tbmofeu3144/DroidInfo-releases-/releases
+- **Все релизы и файлы:** https://github.com/Tbmofeu3144/droidinfo/releases
 
 Рекомендуется скачивать файлы только с официального сайта или из этого репозитория.
 
 ## Как установить
 
-1. Откройте страницу [Releases](https://github.com/Tbmofeu3144/DroidInfo-releases-/releases).
+1. Откройте страницу [Releases](https://github.com/Tbmofeu3144/droidinfo/releases).
 2. Выберите нужную версию.
 3. В разделе **Assets** скачайте подходящий файл.
 4. Для Windows запустите установщик `.exe` либо распакуйте `.zip`, если это portable-сборка.
